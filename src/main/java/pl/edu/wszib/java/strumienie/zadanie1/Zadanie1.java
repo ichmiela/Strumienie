@@ -1,6 +1,5 @@
-package pl.edu.wszib.java.strumienie;
+package pl.edu.wszib.java.strumienie.zadanie1;
 import java.util.*;
-import java.util.stream.*;
 
 public class Zadanie1 {
     public static void main(String[] args) {
